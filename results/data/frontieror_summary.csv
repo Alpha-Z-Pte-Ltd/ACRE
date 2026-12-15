@@ -1,0 +1,6 @@
+method,execution,feasibility,solution_quality,qte,source,tasks,instances,execution_count,feasibility_count,quality_count,qte_count
+GPT-6 Sol xhigh,0.66,0.58,0.34,0.31,Per-instance data (frontieror_comparison.csv),20,100,66/100,58/100,34/100,31/100
+EoH,0.96,0.93,0.53,0.52,Per-instance data (frontieror_comparison.csv),20,100,96/100,93/100,53/100,52/100
+OpenEvolve,1.0,0.97,0.68,0.67,Per-instance data (frontieror_comparison.csv),20,100,100/100,97/100,68/100,67/100
+CORAL,0.98,0.99,0.72,0.71,Per-instance data (frontieror_comparison.csv),20,100,98/100,99/100,72/100,71/100
+ACRE,1.0,1.0,0.84,0.78,Per-instance data (frontieror_comparison.csv),20,100,100/100,100/100,84/100,78/100

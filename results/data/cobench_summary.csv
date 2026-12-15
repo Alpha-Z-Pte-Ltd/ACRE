@@ -1,0 +1,7 @@
+method,group,average_score,valid_rate,survival_rate,source,problems,instances
+ACRE,This work,0.97,1.0,0.712,This work (per-instance data),36,6155
+LACE,LLM-based,0.945,0.889,0.544,Per-instance data (cobench_instances.csv),36,6155
+EoH,LLM-based,0.95,0.944,0.573,Per-instance data (cobench_instances.csv),36,6155
+FunSearch,LLM-based,0.939,0.917,0.639,Per-instance data (cobench_instances.csv),36,6155
+gpt-6 sol xhigh,Bare LLM,0.728,0.667,0.245,Per-instance data (cobench_instances.csv),36,6155
+Classical solver,Classical,0.797,0.611,0.394,"CO-Bench (Sun et al., AAAI 2026), Figure 3",36,

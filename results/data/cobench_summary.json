@@ -1,0 +1,62 @@
+[
+ {
+  "method": "ACRE",
+  "group": "This work",
+  "average_score": 0.97,
+  "valid_rate": 1.0,
+  "survival_rate": 0.712,
+  "source": "This work (per-instance data)",
+  "problems": 36,
+  "instances": 6155
+ },
+ {
+  "method": "LACE",
+  "group": "LLM-based",
+  "average_score": 0.945,
+  "valid_rate": 0.889,
+  "survival_rate": 0.544,
+  "source": "Per-instance data (cobench_instances.csv)",
+  "problems": 36,
+  "instances": 6155
+ },
+ {
+  "method": "EoH",
+  "group": "LLM-based",
+  "average_score": 0.95,
+  "valid_rate": 0.944,
+  "survival_rate": 0.573,
+  "source": "Per-instance data (cobench_instances.csv)",
+  "problems": 36,
+  "instances": 6155
+ },
+ {
+  "method": "FunSearch",
+  "group": "LLM-based",
+  "average_score": 0.939,
+  "valid_rate": 0.917,
+  "survival_rate": 0.639,
+  "source": "Per-instance data (cobench_instances.csv)",
+  "problems": 36,
+  "instances": 6155
+ },
+ {
+  "method": "gpt-6 sol xhigh",
+  "group": "Bare LLM",
+  "average_score": 0.728,
+  "valid_rate": 0.667,
+  "survival_rate": 0.245,
+  "source": "Per-instance data (cobench_instances.csv)",
+  "problems": 36,
+  "instances": 6155
+ },
+ {
+  "method": "Classical solver",
+  "group": "Classical",
+  "average_score": 0.797,
+  "valid_rate": 0.611,
+  "survival_rate": 0.394,
+  "source": "CO-Bench (Sun et al., AAAI 2026), Figure 3",
+  "problems": 36,
+  "instances": null
+ }
+]

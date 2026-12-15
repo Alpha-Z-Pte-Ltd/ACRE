@@ -1,0 +1,53 @@
+{
+  "description": "Fig. 4: CO-Bench, three metrics. Values are computed from results/data/cobench_instances.csv, except the classical solver, quoted from CO-Bench (Sun et al., AAAI 2026), Figure 3.",
+  "methods": [
+    {
+      "name": "ACRE",
+      "group": "This work",
+      "avg": 0.97,
+      "valid": 1.0,
+      "surv": 0.712,
+      "source": "This work (per-instance data)"
+    },
+    {
+      "name": "LACE",
+      "group": "LLM-based",
+      "avg": 0.945,
+      "valid": 0.889,
+      "surv": 0.544,
+      "source": "Per-instance data (cobench_instances.csv)"
+    },
+    {
+      "name": "EoH",
+      "group": "LLM-based",
+      "avg": 0.95,
+      "valid": 0.944,
+      "surv": 0.573,
+      "source": "Per-instance data (cobench_instances.csv)"
+    },
+    {
+      "name": "FunSearch",
+      "group": "LLM-based",
+      "avg": 0.939,
+      "valid": 0.917,
+      "surv": 0.639,
+      "source": "Per-instance data (cobench_instances.csv)"
+    },
+    {
+      "name": "gpt-6 sol xhigh",
+      "group": "Bare LLM",
+      "avg": 0.728,
+      "valid": 0.667,
+      "surv": 0.245,
+      "source": "Per-instance data (cobench_instances.csv)"
+    },
+    {
+      "name": "Classical solver",
+      "group": "Classical",
+      "avg": 0.797,
+      "valid": 0.611,
+      "surv": 0.394,
+      "source": "CO-Bench (Sun et al., AAAI 2026), Figure 3"
+    }
+  ]
+}

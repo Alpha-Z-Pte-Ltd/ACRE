@@ -1,0 +1,72 @@
+[
+ {
+  "method": "GPT-6 Sol xhigh",
+  "execution": 0.66,
+  "feasibility": 0.58,
+  "solution_quality": 0.34,
+  "qte": 0.31,
+  "source": "Per-instance data (frontieror_comparison.csv)",
+  "tasks": 20,
+  "instances": 100,
+  "execution_count": "66/100",
+  "feasibility_count": "58/100",
+  "quality_count": "34/100",
+  "qte_count": "31/100"
+ },
+ {
+  "method": "EoH",
+  "execution": 0.96,
+  "feasibility": 0.93,
+  "solution_quality": 0.53,
+  "qte": 0.52,
+  "source": "Per-instance data (frontieror_comparison.csv)",
+  "tasks": 20,
+  "instances": 100,
+  "execution_count": "96/100",
+  "feasibility_count": "93/100",
+  "quality_count": "53/100",
+  "qte_count": "52/100"
+ },
+ {
+  "method": "OpenEvolve",
+  "execution": 1.0,
+  "feasibility": 0.97,
+  "solution_quality": 0.68,
+  "qte": 0.67,
+  "source": "Per-instance data (frontieror_comparison.csv)",
+  "tasks": 20,
+  "instances": 100,
+  "execution_count": "100/100",
+  "feasibility_count": "97/100",
+  "quality_count": "68/100",
+  "qte_count": "67/100"
+ },
+ {
+  "method": "CORAL",
+  "execution": 0.98,
+  "feasibility": 0.99,
+  "solution_quality": 0.72,
+  "qte": 0.71,
+  "source": "Per-instance data (frontieror_comparison.csv)",
+  "tasks": 20,
+  "instances": 100,
+  "execution_count": "98/100",
+  "feasibility_count": "99/100",
+  "quality_count": "72/100",
+  "qte_count": "71/100"
+ },
+ {
+  "method": "ACRE",
+  "execution": 1.0,
+  "feasibility": 1.0,
+  "solution_quality": 0.84,
+  "qte": 0.78,
+  "source": "Per-instance data (frontieror_comparison.csv)",
+  "tasks": 20,
+  "instances": 100,
+  "execution_count": "100/100",
+  "feasibility_count": "100/100",
+  "quality_count": "84/100",
+  "qte_count": "78/100"
+ }
+]

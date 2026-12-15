@@ -1,0 +1,40 @@
+{
+  "description": "Fig. 3a-d: FrontierOR self-evolution subset, four metrics over the same 100 official large instances for every method. Values are computed from results/data/frontieror_comparison.csv.",
+  "methods": [
+    {
+      "method": "GPT-6 Sol xhigh",
+      "execution": 0.66,
+      "feasibility": 0.58,
+      "quality": 0.34,
+      "qte": 0.31
+    },
+    {
+      "method": "EoH",
+      "execution": 0.96,
+      "feasibility": 0.93,
+      "quality": 0.53,
+      "qte": 0.52
+    },
+    {
+      "method": "OpenEvolve",
+      "execution": 1.0,
+      "feasibility": 0.97,
+      "quality": 0.68,
+      "qte": 0.67
+    },
+    {
+      "method": "CORAL",
+      "execution": 0.98,
+      "feasibility": 0.99,
+      "quality": 0.72,
+      "qte": 0.71
+    },
+    {
+      "method": "ACRE",
+      "execution": 1.0,
+      "feasibility": 1.0,
+      "quality": 0.84,
+      "qte": 0.78
+    }
+  ]
+}
