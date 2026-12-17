@@ -152,6 +152,12 @@ differ slightly from the recorded values.
 
 ## 3. ACRE system: run the method yourself
 
+> **Mac only.** The ACRE system currently runs only on Apple computers
+> (macOS). Windows, Linux and other systems are not supported yet. Please use a
+> Mac to run and verify it. Without a Mac, you can still check the results in
+> Figs. 3 and 4 with the [Colab notebook](#2-colab-notebook-rerun-the-results),
+> which runs in a web browser.
+
 **Download:** [ACRE.zip](https://github.com/Alpha-Z-Pte-Ltd/ACRE/releases/latest/download/ACRE.zip)
 
 **Tutorial video (3 min, with narration):** [ACRE_tutorial.mp4](https://github.com/Alpha-Z-Pte-Ltd/ACRE/releases/latest/download/ACRE_tutorial.mp4)
